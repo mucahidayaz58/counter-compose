@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Geri Sayım</string>
+
+    <string name="stopwatch_channel_name">Kronometre</string>
+    <string name="stopwatch_channel_desc">Çalışan kronometre bildirimi</string>
+    <string name="stopwatch_title">Kronometre</string>
+    <string name="stopwatch_running">Çalışıyor…</string>
+    <string name="action_stop">Durdur</string>
+    <string name="stopwatch_paused">Duraklatıldı</string>
+
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Sürdür</string>
+    <string name="action_reset">Sıfırla</string>
+</resources>
